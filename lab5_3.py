@@ -48,7 +48,8 @@ SERIES = {
     "Trung bình lớp": (2, "#2ca02c"),
 }
 
-st.title("Hello, DP212011")
+from ho_so import show_profile
+show_profile()
 
 # ===== 1. TỔNG QUAN NĂNG LỰC =====
 st.header("1. Tổng quan năng lực xử lý dữ liệu")
